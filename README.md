@@ -15,6 +15,10 @@ If you are interested I have a [blog](https://usbsid.loudai.nl/blog) on how USBS
 | [c++ driver][4]  | [![drrelease][D1]][DA]  | [![drtag][D2]][DB]  | [![drbuild][D3]][DB]  | [![drlicense][D4]][DE]  |
 | [java driver][5] | [![drrelease][E1]][EA]  | [![drtag][E2]][EB]  | [![drbuild][E3]][EB]  | [![drlicense][D4]][DE]  |
 
+<img src="cards/datasheet.svg" alt="Coding statistics drawn as a chip data sheet" width="860">
+
+<img src="cards/badges.svg" alt="Coding badges drawn as DIP chips" width="860">
+
 [1]: https://github.com/LouDnl/USBSID-Pico
 [2]: https://github.com/LouDnl/USBSID-Configtool
 [3]: https://github.com/LouDnl/USBSID-Player
